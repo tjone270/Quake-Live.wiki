@@ -1,4 +1,5 @@
 This is a user-editable list of all Quake Live servers and their owners.
+IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 
 | Owner | Servers | Contact 
 | :---- | :-----: | :------ 
@@ -6,3 +7,4 @@ This is a user-editable list of all Quake Live servers and their owners.
 |sno|Omega|IRC
 |vks|-----vks----*|IRC
 |Gelenkbusfahrer|Bus Station|[station.boards.net](http://station.boards.net)
+|mattiZed|NAKED|IRC, www.naked-ql.de
