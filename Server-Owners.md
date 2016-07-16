@@ -9,3 +9,4 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |Gelenkbusfahrer|Bus Station|[station.boards.net](http://station.boards.net)
 |mattiZed|NAKED|IRC, www.naked-ql.de
 |zurn|S!N|IRC
+|BOGDOG|#WARP|IRC, Discord
