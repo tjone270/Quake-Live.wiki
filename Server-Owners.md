@@ -1,5 +1,5 @@
 This is a user-editable list of all Quake Live servers and their owners.
-IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
+* IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 
 | Owner | Servers | Contact 
 | :---- | :-----: | :------ 
