@@ -4,7 +4,7 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 | Owner | Servers | Contact 
 | :---- | :-----: | :------ 
 |b1ngo|team-pRophecy|IRC, www.team-pRophecy.de
-|BOGDOG|#WARP|IRC, Discord
+|BOGDOG|#WARP|IRC, Discord, [via website](http://warpclan.weebly.com/contact-us.html)
 |Gelenkbusfahrer|Bus Station|[station.boards.net](http://station.boards.net)
 |lwf|#* Location - Gameytype|IRC, Discord
 |mattiZed|NAKED|IRC, www.naked-ql.de
