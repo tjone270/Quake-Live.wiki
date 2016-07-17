@@ -11,3 +11,4 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |zurn|S!N|IRC
 |BOGDOG|#WARP|IRC, Discord
 |b1ngo|team-pRophecy|IRC, www.team-pRophecy.de
+|TaRGeT|TaRGeT's !NSTA Server|dclxv1.616@gmail.com
