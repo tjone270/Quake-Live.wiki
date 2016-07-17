@@ -10,3 +10,4 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |mattiZed|NAKED|IRC, www.naked-ql.de
 |zurn|S!N|IRC
 |BOGDOG|#WARP|IRC, Discord
+|b1ngo|team-pRophecy|IRC, www.team-pRophecy.de
