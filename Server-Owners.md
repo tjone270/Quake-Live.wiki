@@ -9,6 +9,7 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |Gelenkbusfahrer|Bus Station|[station.boards.net](http://station.boards.net)
 |lwf|#* Location - Gameytype|IRC, Discord
 |mattiZed|NAKED|IRC, www.naked-ql.de
+|rzeka|drunkm / HappyFragin|IRC, Discord
 |sno|Omega|IRC
 |TaRGeT|TaRGeT's !NSTA Server|dclxv1.616@gmail.com
 |tjone270/Purger|The Purgery|IRC, Discord or [Email](mailto:thomas@tomtecsolutions.com)
