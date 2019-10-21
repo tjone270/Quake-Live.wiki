@@ -7,7 +7,7 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |BOGDOG|#WARP|IRC, Discord, [via website](http://warpclan.weebly.com/contact-us.html)
 |Cage|Cage Servers, Australia|cageau@gmail.com
 |Gelenkbusfahrer|Bus Station|[IRC](http://webchat.quakenet.org/?channels=busstation), [station.boards.net](http://station.boards.net)
-|lwf|#* Location - Gameytype|IRC, Discord
+|lwf|#* Location - Gametype|IRC, Discord
 |mattiZed|NAKED|IRC, www.naked-ql.de
 |rzeka|drunkm / HappyFragin|IRC, Discord
 |sno|Omega|IRC
