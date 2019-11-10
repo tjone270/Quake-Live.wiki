@@ -12,6 +12,6 @@ IRC: #qldedsrv or #minqlbot on Quakenet / www.Quakenet.org
 |rzeka|drunkm / HappyFragin|IRC, Discord
 |sno|Omega|IRC
 |TaRGeT|TaRGeT's !NSTA Server|dclxv1.616@gmail.com
-|tjone270/Purger|The Purgery|IRC, Discord or [Email](mailto:thomas@tomtecsolutions.com)
+|tjone270/Purger|The Purgery|IRC, Discord or [Email](mailto:me@tjone270.org)
 |vks|-----vks----*|IRC
 |zurn|S!N|IRC
